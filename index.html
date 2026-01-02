@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Simulation - Universiti Malaya</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=1920') center/cover fixed;
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        .icon {
+            width: 70px;
+            height: 70px;
+            background: #10b981;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            color: white;
+        }
+        h1 {
+            text-align: center;
+            color: #1e293b;
+            margin-bottom: 10px;
+            font-size: 1.5rem;
+        }
+        .safe-badge {
+            text-align: center;
+            background: #d1fae5;
+            color: #065f46;
+            padding: 8px 20px;
+            border-radius: 20px;
+            display: inline-block;
+            margin: 0 auto 25px;
+            font-weight: 600;
+        }
+        .center { text-align: center; }
+        p { line-height: 1.6; color: #555; margin-bottom: 15px; }
+        h2 { color: #1e293b; margin: 25px 0 12px; font-size: 1.1rem; }
+        .section {
+            background: #f8fafc;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        .red-flags { background: #fef2f2; border-left: 4px solid #ef4444; }
+        .tips { background: #ecfdf5; border-left: 4px solid #10b981; }
+        ul { padding-left: 20px; }
+        li { margin: 8px 0; color: #555; }
+        code {
+            background: #e2e8f0;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            color: #888;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">✓</div>
+        <h1>You've Been Caught in a Phishing Simulation!</h1>
+        <div class="center">
+            <span class="safe-badge">🔒 Your account is safe</span>
+        </div>
+        
+        <p>Don't worry! This was an <strong>educational simulation</strong> by UM students for a cybersecurity assignment. No data was collected.</p>
+
+        <h2>⚠️ Why You Fell For It</h2>
+        <div class="section">
+            <ul>
+                <li><strong>Urgency</strong> — 12-hour deadline made you act fast</li>
+                <li><strong>Authority</strong> — We pretended to be UM IT Helpdesk</li>
+                <li><strong>Fear</strong> — Threat of losing email access</li>
+            </ul>
+        </div>
+
+        <h2>🚩 Red Flags You Missed</h2>
+        <div class="section red-flags">
+            <ul>
+                <li>Fake domain: <code>it-um-edu.my</code> instead of <code>um.edu.my</code></li>
+                <li>Suspicious link URL (not an official UM site)</li>
+                <li>UM never asks you to "validate" accounts via email</li>
+            </ul>
+        </div>
+
+        <h2>🛡️ Stay Safe Next Time</h2>
+        <div class="section tips">
+            <ul>
+                <li>Always check the sender's email domain</li>
+                <li>Hover over links before clicking</li>
+                <li>Don't rush — verify through official channels</li>
+                <li>When in doubt, contact PTM directly</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p>Social Engineering Research Project — Universiti Malaya © 2026</p>
+        </div>
+    </div>
+</body>
+</html>
